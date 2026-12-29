@@ -1,9 +1,9 @@
 # Privacy Policy: PDF Text Eraser & Editor
 
-**Effective date:** October 10, 2026
+**Effective date:** December 29, 2026
 **Developer:** Farhan Bashir (Bashir Sons of Apps)
 **Contact:** farhanraza9911@gmail.com
-**App:** PDF Text Eraser & Editor, Android package `com.farhan.pdfeditor`, and its web version
+**App:** PDF Text Eraser & Editor, Android package `com.farhan.pdfeditor`, its web version, and its Chrome extension
 
 This policy explains what information the app uses, why, and the choices you have.
 
@@ -89,11 +89,23 @@ Document processing stays on your device and inside the app's private storage, w
 
 The web version (PDF editor, image editor, document scanner and CV maker) runs entirely in your browser. Files and pictures you open are not uploaded; text recognition runs inside the browser; it works offline after it is loaded. CV details you type are kept only in your browser's local storage on your device (delete them with "Clear all"). It does not show ads and does not use cookies for tracking.
 
-## 11. Changes to this policy
+## 11. Chrome extension
+
+The Chrome extension "PDF Text Eraser & Editor" works fully on your computer, inside your browser.
+
+- PDFs, pictures, scans and CVs you open or create are processed locally. They are never uploaded to us or to any server, and the extension makes no network requests of its own.
+- Text recognition (OCR) runs inside the extension; nothing is sent online.
+- The CV Maker keeps the details you type (for example name, phone, email, address, work history), the chosen template and an optional photo in the extension's local browser storage (chrome.storage) on your device only. You can remove them with "Clear everything" or by uninstalling the extension.
+- The extension also stores on your device only: your Pro key (if you enter one), an anonymous device ID used to lock that key to this browser, and a count of today's free saves. These are never transmitted.
+- The only permission requested is `storage`. The extension does not read the web pages you visit, your browsing history, cookies, or any other site data. It has no ads, no analytics and no tracking.
+- The "Email us" button opens your own email app with a message to our contact address; nothing is sent unless you send it. The "More apps and games" and "Visit our website" buttons open https://bashir-sons.pages.dev in a new tab, which has its own privacy practices.
+- We do not sell or share user data, and we do not use or transfer user data for purposes unrelated to the extension's single purpose (viewing and editing PDF files and making CVs).
+
+## 12. Changes to this policy
 
 If this policy changes, the new version will be published at this address with a new effective date.
 
-## 12. Contact
+## 13. Contact
 
 Questions or requests: **farhanraza9911@gmail.com**
 Developer: **Farhan Bashir**, Bashir Sons of Apps
